@@ -1,0 +1,24 @@
+import java.io.BufferedReader;
+import java.io.IOException;
+import java.io.InputStreamReader;
+import java.util.ArrayList;
+import java.util.List;
+
+public class GradeStat {
+    public static void main(String[] args) throws IOException {
+        BufferedReader in = new BufferedReader(new InputStreamReader(System.in));
+        in.readLine(); // skip the header line
+        List<Integer> scores = new ArrayList<>();
+        String line;
+        while ((line = in.readLine()) != null) {
+            String[] fields = line.split(",");
+            scores.add(Integer.parseInt(fields[1]));
+        }
+        int sum = 0;
+        for (int s : scores) {
+            sum += s;
+        }
+        System.out.println("count: " + scores.size());
+        System.out.println("average: " + sum / scores.size());
+    }
+}

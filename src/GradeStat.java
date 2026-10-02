@@ -11,6 +11,9 @@ public class GradeStat {
         List<Integer> scores = new ArrayList<>();
         String line;
         while ((line = in.readLine()) != null) {
+            if (line.isBlank()) {
+                continue;
+            }
             String[] fields = line.split(",");
             scores.add(Integer.parseInt(fields[1]));
         }

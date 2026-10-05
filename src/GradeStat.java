@@ -3,6 +3,7 @@ import java.io.IOException;
 import java.io.InputStreamReader;
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Locale;
 
 public class GradeStat {
     public static void main(String[] args) throws IOException {
@@ -22,6 +23,6 @@ public class GradeStat {
             sum += s;
         }
         System.out.println("count: " + scores.size());
-        System.out.println("average: " + sum / scores.size());
+        System.out.printf(Locale.ROOT, "average: %.1f%n", (double) sum / scores.size());
     }
 }

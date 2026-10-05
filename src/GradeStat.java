@@ -18,11 +18,8 @@ public class GradeStat {
             String[] fields = line.split(",");
             scores.add(Integer.parseInt(fields[1]));
         }
-        int sum = 0;
-        for (int s : scores) {
-            sum += s;
-        }
-        System.out.println("count: " + scores.size());
-        System.out.printf(Locale.ROOT, "average: %.1f%n", (double) sum / scores.size());
+        Stats stats = new Stats(scores);
+        System.out.println("count: " + stats.count());
+        System.out.printf(Locale.ROOT, "average: %.1f%n", stats.average());
     }
 }

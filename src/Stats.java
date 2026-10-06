@@ -18,4 +18,20 @@ public class Stats {
         }
         return (double) sum / scores.size();
     }
+
+    public int max() {
+        int max = Integer.MIN_VALUE;
+        for (int s : scores) {
+            max = Math.max(max, s);
+        }
+        return max;
+    }
+
+    public int min() {
+        int min = Integer.MAX_VALUE;
+        for (int s : scores) {
+            min = Math.min(min, s);
+        }
+        return min;
+    }
 }

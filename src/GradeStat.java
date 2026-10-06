@@ -21,5 +21,7 @@ public class GradeStat {
         Stats stats = new Stats(scores);
         System.out.println("count: " + stats.count());
         System.out.printf(Locale.ROOT, "average: %.1f%n", stats.average());
+        System.out.println("max: " + stats.max());
+        System.out.println("min: " + stats.min());
     }
 }

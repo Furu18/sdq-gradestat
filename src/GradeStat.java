@@ -16,7 +16,7 @@ public class GradeStat {
                 continue;
             }
             String[] fields = line.split(",");
-            scores.add(Integer.parseInt(fields[1]));
+            scores.add(Integer.parseInt(fields[1].trim()));
         }
         Stats stats = new Stats(scores);
         System.out.println("count: " + stats.count());

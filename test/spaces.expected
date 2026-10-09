@@ -2,3 +2,4 @@ count: 3
 average: 80.0
 max: 100
 min: 55
+median: 85.0

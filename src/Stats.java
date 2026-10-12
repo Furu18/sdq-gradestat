@@ -20,18 +20,19 @@ public class Stats {
     }
 
     public int max() {
-        int max = Integer.MIN_VALUE;
-        for (int s : scores) {
-            max = Math.max(max, s);
-        }
-        return max;
+        return range()[1];
     }
 
     public int min() {
-        int min = Integer.MAX_VALUE;
+        return range()[0];
+    }
+
+    private int[] range() {
+        int min = 0, max = 0;
         for (int s : scores) {
             min = Math.min(min, s);
+            max = Math.max(max, s);
         }
-        return min;
+        return new int[] {min, max};
     }
 }

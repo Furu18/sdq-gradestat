@@ -35,4 +35,13 @@ public class Stats {
         }
         return new int[] {min, max};
     }
+
+    public double stddev() {
+        double avg = average();
+        double sum = 0;
+        for (int s : scores) {
+            sum += (s - avg) * (s - avg);
+        }
+        return Math.sqrt(sum / scores.size());
+    }
 }

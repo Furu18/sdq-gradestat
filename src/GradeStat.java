@@ -27,5 +27,6 @@ public class GradeStat {
         System.out.printf(Locale.ROOT, "average: %.1f%n", stats.average());
         System.out.println("max: " + stats.max());
         System.out.println("min: " + stats.min());
+        System.out.printf(Locale.ROOT, "stddev: %.1f%n", stats.stddev());
     }
 }

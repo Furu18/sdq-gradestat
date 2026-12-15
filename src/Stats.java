@@ -1,3 +1,5 @@
+import java.util.ArrayList;
+import java.util.Collections;
 import java.util.List;
 
 public class Stats {
@@ -44,5 +46,15 @@ public class Stats {
             sum += (s - avg) * (s - avg);
         }
         return Math.sqrt(sum / scores.size());
+    }
+
+    public double median() {
+        List<Integer> sorted = new ArrayList<>(scores);
+        Collections.sort(sorted);
+        int n = sorted.size();
+        if (n % 2 == 0) {
+            return (sorted.get(n / 2 - 1) + sorted.get(n / 2)) / 2.0;
+        }
+        return sorted.get(n / 2);
     }
 }

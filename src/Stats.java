@@ -28,10 +28,11 @@ public class Stats {
     }
 
     private int[] range() {
-        int min = 0, max = 0;
+        int min = scores.get(0);
+        int max = scores.get(0);
         for (int s : scores) {
-            min = Math.min(min, s);
-            max = Math.max(max, s);
+            if (s < min) min = s;
+            if (s > max) max = s;
         }
         return new int[] {min, max};
     }
